@@ -78,7 +78,7 @@ zines:
         In its physical form, the two themes begin at opposite ends and intersect in the middle. Each slide shows the front and back of a page, divided by the dotted line. The book is designed as a simple quarter-A4 object, assembled with staples and fragments of broken CDs attached to the cover. This prototype is still a work in progress: its structure, translation, and visual logic need further revision so the material form can communicate the idea more clearly.
 
 poems:
-  - title: "Poems in Conversation with Photography"
+  - title: "Leaving"
     rotation: 1.6
     description: "A poetry work in dialogue with photographic images."
     file: "/Leaving.pdf"
