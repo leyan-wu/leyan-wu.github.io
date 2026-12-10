@@ -9,7 +9,6 @@ body_class: practice-page
 <p class="practice-framing">{{ site.data.creative.framing }}</p>
 
 <header class="practice-section-heading">
-  <p class="editorial-index">01 / EMBODIED INTERACTION</p>
   <h2>Interactive Work</h2>
 </header>
 
@@ -33,7 +32,6 @@ body_class: practice-page
 {% endif %}
 
 <header class="practice-section-heading">
-  <p class="editorial-index">02 / MOVING IMAGE</p>
   <h2>Film</h2>
 </header>
 
@@ -77,7 +75,6 @@ body_class: practice-page
 {% endif %}
 
 <header class="practice-section-heading">
-  <p class="editorial-index">03 / TEXT &amp; IMAGE</p>
   <h2>Poetry</h2>
 </header>
 
@@ -116,7 +113,6 @@ body_class: practice-page
 {% endif %}
 
 <header class="practice-section-heading">
-  <p class="editorial-index">04 / FRAGMENTS</p>
   <h2>Zines</h2>
 </header>
 

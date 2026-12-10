@@ -39,21 +39,7 @@ body_class: about-page
     <p class="editorial-index">04 / NEXT</p>
     <h2 id="about-goals-title">Where this work is going</h2>
     <p>{{ profile.looking_for }} <a href="mailto:lw403@duke.edu">Get in touch →</a></p>
-    {% if profile.cv and profile.cv != "" %}<p><a href="{{ profile.cv | relative_url }}">Download CV (PDF)</a></p>{% endif %}
+    {% if profile.cv and profile.cv != "" %}<p><a href="{{ profile.cv }}" target="_blank" rel="noopener">Download CV (PDF)</a></p>{% endif %}
   </section>
 
-  <aside class="about-aside">
-    <div>
-      <p class="editorial-index">MARGINALIA / WOLFGANG</p>
-      <p class="about-aside-text">{{ profile.wolfgang }}</p>
-    </div>
-    <img
-      class="about-aside-photo"
-      src="{{ profile.wolfgang_photo | relative_url }}"
-      alt="Wolfgang"
-      width="800"
-      height="600"
-      loading="lazy"
-    >
-  </aside>
 </div>

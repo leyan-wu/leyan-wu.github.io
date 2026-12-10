@@ -8,10 +8,6 @@ body_class: publications-page
 {% assign pubs = site.data.publications %}
 
 <div class="publications-page-inner">
-  <div class="publications-intro-grid">
-    <p class="editorial-index">WRITING / PROCEEDINGS</p>
-    <p>Selected publications across human–AI collaboration, creative systems, and reflective making.</p>
-  </div>
   {% if pubs and pubs.size > 0 %}
   <div class="publications-list">
     {% for pub in pubs %}
@@ -20,7 +16,7 @@ body_class: publications-page
       <div class="publication-copy">
         <p class="publication-venue">{{ pub.venue }} · {{ pub.status }}</p>
         <h2 class="publication-title">{{ pub.title }}</h2>
-        <p class="publication-authors">{{ pub.authors }} <span>({{ pub.role }})</span></p>
+        <p class="publication-authors">{{ pub.authors | escape | replace: 'Wu, L.', '<strong>Wu, L.</strong>' }}</p>
         {% if pub.link and pub.link != "" %}
         <p><a class="text-arrow" href="{{ pub.link }}" target="_blank" rel="noopener noreferrer">View paper <span>↗</span></a></p>
         {% endif %}

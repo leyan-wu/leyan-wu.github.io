@@ -14,7 +14,9 @@
     {% endif %}
   </header>
 
-  {% include case-study-glance.html project=p %}
+  {% if page.layout == 'practice-case-study' %}
+    {% include case-study-glance.html project=p %}
+  {% endif %}
 
   {% if cs.hero.image and cs.hero.image != "" %}
   <figure class="case-study-figure case-study-hero-teaser">
@@ -68,7 +70,7 @@
   </section>
   {% endif %}
 
-  {% if p.tags and p.tags.size > 0 %}
+  {% if page.layout == 'practice-case-study' and p.tags and p.tags.size > 0 %}
   <div class="case-study-tags">
     {% for tag in p.tags %}
     <span class="project-tag">{{ tag }}</span>

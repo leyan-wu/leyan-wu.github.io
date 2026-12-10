@@ -3,6 +3,11 @@
 
 @import "minima";
 
+:root {
+  --font-heading: 'Newsreader', Georgia, serif;
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+}
+
 /* 极简设计系统 */
 :root {
   --max-width: 800px;
@@ -2592,9 +2597,24 @@ article.publications-page {
   padding: clamp(1.5rem, 3vw, 2.2rem);
 }
 
-.creative-list-paper .creative-item::before {
-  width: 72px;
-  background: rgba(154, 71, 43, 0.5);
+/* Keep Practice cards upright and stationary, including on hover. */
+.practice-page .creative-list-paper .creative-item,
+.practice-page .creative-list-paper .creative-item:hover {
+  transform: none;
+  transition: none;
+  margin-top: 0;
+  box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.practice-page .creative-list-paper .creative-item::before,
+.practice-page .interactive-collage-image::after {
+  content: none;
+}
+
+.practice-page .interactive-collage-image,
+.practice-page .interactive-entry:hover .interactive-collage-image {
+  transform: none;
+  transition: none;
 }
 
 .film-photo-grid-teaser {
@@ -2990,4 +3010,40 @@ article.publications-page {
     gap: 1rem;
     flex-wrap: wrap;
   }
+}
+
+/* Two-family typography system. Descendants inherit their text role so
+   links, labels and emphasis cannot introduce a third font family. */
+body {
+  font-family: var(--font-body);
+}
+
+body * {
+  font-family: inherit !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+.site-title {
+  font-family: var(--font-heading) !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-style: normal !important;
+}
+
+/* About uses one body-text treatment throughout the page. */
+.practice-page .creative-item h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 1rem;
+}
+
+.about-editorial p:not(.editorial-index),
+.about-editorial li {
+  font-size: 1rem !important;
+  line-height: 1.65 !important;
+  color: var(--text-primary) !important;
+  letter-spacing: normal;
+  font-weight: 400;
 }

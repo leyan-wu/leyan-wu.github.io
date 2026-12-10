@@ -12,7 +12,6 @@
     {% endif %}
   </header>
 
-  {% include case-study-glance.html project=p %}
 
   <section class="case-study-hero-block">
     {% if cs.hero.image and cs.hero.image != "" %}
@@ -99,13 +98,6 @@
     <p>{{ cs.why_it_matters }}</p>
   </section>
 
-  {% if p.tags and p.tags.size > 0 %}
-  <div class="case-study-tags">
-    {% for tag in p.tags %}
-    <span class="project-tag">{{ tag }}</span>
-    {% endfor %}
-  </div>
-  {% endif %}
 
   {% if p.paper %}
   <p class="case-study-paper"><strong>Publication:</strong> {{ p.paper }}</p>
